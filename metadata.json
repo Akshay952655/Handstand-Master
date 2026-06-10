@@ -1,0 +1,6 @@
+{
+  "name": "Handstand Master",
+  "description": "Precision training platform for athletes committed to mastering the discipline and balance of the handstand. Includes dedicated workouts, active hold timers, reference guides, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
